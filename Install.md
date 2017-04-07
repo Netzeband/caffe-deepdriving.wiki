@@ -26,15 +26,9 @@
 * Clone the repository:
 
 ```
-git clone https://github.com/Netzeband/DeepDriving-caffe.git caffe-deepdriving
+git clone https://github.com/Netzeband/caffe-deepdriving.git
 cd caffe-deepdriving
 ``` 
-
-* Checkout deepdriving branch
-
-```
-git checkout deepdriving
-```
 
 * The path on which caffe was cloned is called `<repository-path>` in the following instructions.
 
