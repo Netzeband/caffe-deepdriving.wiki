@@ -86,7 +86,7 @@ Max Forward Time   : 0.0391422s
 ```
 ## Start the (fast) Database Verification Tool
 
-* There is also a fast verification tool available, which does not process each frame individually by the network, but uses a batch-size of 64 frames. This tool does not have a graphical output. But it outputs the current mean error measurements after all 1000 frames.
+* There is also a fast verification tool available, which does not process each frame individually by the network, but uses a batch-size of 64 frames. This tool does not have a graphical output. It outputs the current mean error measurements after every 1000 frames.
 
 * Run the verification script from the caffe-repository:
     * ***Note:*** The first parameter is only necessary if another database is used then the database defined by `DEEPDRIVING_DATABASE_PATH`.
