@@ -6,7 +6,7 @@ This chapter explains how to use the network for driving in TORCS and test it's 
 
 ## Pre-Requirement
 
-* The caffe framework from the branch "deepdriving" is build and installed correctly.
+* The caffe framework from this repository is build and installed correctly.
 * TORCS is installed and running as explained here. ***ToDo: Add link to Torcs setup description***
 * A training checkpoint is needed (a pre-trained checkpoint from the original DeepDriving project is stored at this branch in directory `<repository-root>/torcs/pre_trained`).
 
