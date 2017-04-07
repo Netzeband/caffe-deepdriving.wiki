@@ -19,10 +19,6 @@ export DEEPDRIVING_CAFFE_PATH=<path-to-installation>
 
 * ***(optional)*** `DEEPDRIVING_DATABASE_PATH` must contain a path to the recorded data (for example the trainings data). If this variable is not defined, the database must be provided as first argument of the verification script.
 
-``` 
-export DEEPDRIVING_DATABASE_PATH=<path-to-database>
-``` 
-
 * ***(optional)*** `DEEPDRIVING_MODEL_PATH` must contain a path to the caffe model (for example `<repository-path>/torcs/pre_trained/driving_run_1F.prototxt`). If this variable is not defined, the pre-trained model from this repository is used.
 
 * ***(optional)*** `DEEPDRIVING_WEIGHTS_PATH` must contain a path to the trained caffe weights of the model (for example `<repository-path>/torcs/pre_trained/driving_train_1F_iter_140000.caffemodel`). If this variable is not defined, the pre-trained model from this repository is used.
