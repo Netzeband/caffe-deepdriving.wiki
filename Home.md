@@ -6,7 +6,7 @@ Caffe is a deep learning framework which can be found here: http://caffe.berkele
 
 In the patch directory, patch files are included, which define all changes on caffe-files compared to the caffe version 1.0.0rc5.
 
-***Please take the original licenses of both projects (Caffe and DeepDriving) into account when using these files.***
+***Please take the original licenses of both projects (Caffe and DeepDriving) into account when using this project.***
 
 For further details see the instructions:
 * [Install Caffe on Ubuntu 14.04](https://github.com/Netzeband/caffe-deepdriving/wiki/Install)
