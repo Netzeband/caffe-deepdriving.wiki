@@ -75,7 +75,7 @@ cd <repository-path>/torcs
 
 * Press "New Race".
 
-* When the race have been start, select the Semantic Visualization window (the window with the green background) and press "p" to enable data communication between TORCS and the Caffe application. 
+* After the start of the race, select the Semantic Visualization window (the window with the green background) and press "p" to enable data communication between TORCS and the Caffe application. 
 
 * Press '1' to '6', '9' and 'M' (maybe several times) to disable all HUD elements. Press F2 to switch to the first person view. Sometimes you have to select the right car with 'Page-Up'.
 
