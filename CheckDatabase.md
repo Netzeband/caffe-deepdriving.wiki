@@ -62,4 +62,4 @@ cd <repository-path>/torcs
 
 ## Next Step 
 
-* [[Test the Network|Test]]
+* [[Drive in TORCS|Test]]
