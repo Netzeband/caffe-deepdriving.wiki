@@ -44,13 +44,13 @@ cmake-gui &
 * Enter `<repository-path>/build/linux-64-gpu/release` in the field "Where to build the binaries".
     * ***Note:*** In this instructions we will build caffe for a 64bit Linux (Ubuntu 14.04) with GPU support.
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/install/01-cmake-setup.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/install/01-cmake-setup.png)
 
 * Press "Configure". If it asks you to create the build-directory, answer with "Yes". 
 
 * Chose "Unix Makefiles" and the option "Use default native compilers". Then press "Finish".
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/install/02-cmake-setup.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/install/02-cmake-setup.png)
 
 * It will now check your system and tell you if something is missing (any libraries for example). If something is missing it will show you red warnings in the console window below the "Configure" and "Generate" button.
 
@@ -63,7 +63,7 @@ cmake-gui &
     
 * If everything is correct it should look like:
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/install/03-cmake-setup.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/install/03-cmake-setup.png)
 
 * The following configure summary is shown:
 
