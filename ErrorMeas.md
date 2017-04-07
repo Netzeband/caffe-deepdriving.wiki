@@ -100,7 +100,7 @@ cd <repository-path>/torcs
 
 ## Error Measurement Examples
 
-* There are three types of error measures calculated: The mean absolute error (MAE) and the standard deviation (SD) of the absolute error. These are the error types used by the author Mr Chen to compare different models with each other.
+* There are three types of error measures calculated: The mean absolute error (MAE) and the standard deviation (SD) of the absolute error. These are the error types used by the author of the DeepDriving project to compare different models with each other.
 
 * Furthermore also the mean squared error is calculated. The sum of the mean squared error of all indicators is used as loss for optimising the network during training. 
 
