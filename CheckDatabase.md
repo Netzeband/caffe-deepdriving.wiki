@@ -40,7 +40,7 @@ cd <repository-path>/torcs
 
 * You should see a window which shows a semantic situation description (lanes, position of host car, distance to traffic cars) and the corresponding frame from the database. On the terminal you can see the label-values for every frame.
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/01-visualize-database.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/01-visualize-database.png)
 
 * At the start the application is in PAUSE mode. Focus the window and press `p` to disable the PAUSE mode.
 
