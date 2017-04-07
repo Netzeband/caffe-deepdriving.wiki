@@ -4,7 +4,7 @@ This is a version of the DeepDriving project (see: http://deepdriving.cs.princet
 
 Caffe is a deep learning framework which can be found here: http://caffe.berkeleyvision.org/ In this version the data layer and euclidean-loss layer have been adapted to the needs of the DeepDriving project. Furthermore several DeepDriving specific applications have been added to the tools directory.
 
-In the patch directory, patch files are included, which define all changes on caffe-files compared to the caffe version 1.0.0rc5.
+In the directory "patches", patch files are included, which define all changes on caffe-files compared to the original caffe version 1.0.0rc5.
 
 ***Please take the original licenses of both projects (Caffe and DeepDriving) into account when using this project.***
 
