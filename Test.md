@@ -47,43 +47,43 @@ cd <repository-path>/torcs
 ./torcs_run.sh 3
 ```
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/01-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/01-run-torcs.png)
 
 * Select "Race" in TORCS
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/02-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/02-run-torcs.png)
 
 * Select "Quick Race" in TORCS
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/03-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/03-run-torcs.png)
 
 * Select "Configure Race" in TORCS (you can skip all configure steps, if you have configured TORCS before)
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/04-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/04-run-torcs.png)
 
 * Select as track type "Road Track" and the track you want to use. For tracks with US lane configuration, you have to use the chenyi tracks of the DeepDriving project. For example "chenyhi-E-Track 6" for 3 lanes. Press "Accept".
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/05-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/05-run-torcs.png)
 
 * Now select all chenyi cars. The car "chenyi_AI12" must be the first one and "chenyi_AI1" must be the last robot car. The 13th car should be "chenyi" which is controlled by the Caffe application. Press "Accept".
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/06-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/06-run-torcs.png)
 
 * Define the win condition (or just keep the default values) and press "Accept".
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/07-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/07-run-torcs.png)
 
 * Press "New Race".
 
-* When the race have been start, select the Semantic Visualisation window (the window with the green background) and press "p" to enable data communication between TORCS and the Caffe application. 
+* When the race have been start, select the Semantic Visualization window (the window with the green background) and press "p" to enable data communication between TORCS and the Caffe application. 
 
 * Press '1' to '6', '9' and 'M' (maybe several times) to disable all HUD elements. Press F2 to switch to the first person view. Sometimes you have to select the right car with 'Page-Up'.
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/08-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/08-run-torcs.png)
 
 * Wait some seconds until the traffic cars leave the starting position and press "c" to enable the host car control.
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/09-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/09-run-torcs.png)
 
 ## Common issues
 
@@ -93,7 +93,7 @@ cd <repository-path>/torcs
 
 ## GUI Explanation
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/DeepDriving-caffe/Images/run/10-run-torcs.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/10-run-torcs.png)
 
 * In the lane view always the current lane and the adjacent lanes are visible. Which means there will be at maximum 3 lanes visible, if the host-car is driving in the center lane or just two, if the host-car is driving at the left or right lane. If the host-car is driving on the most left or right lane marking, only one lane is visible.
 
@@ -121,7 +121,7 @@ cd <repository-path>/torcs
     * `c`: Enables or disables the host car controlling by the application (is off by default).
     * `a`: Switches between driving control by indicators from the network or by the ground truth (network driving is enabled by default). 
     * `ESC`: Exits the application.
-    * `v`: Enables or disables the output of the ground truth in the semantic visualisation (is on by default).
+    * `v`: Enables or disables the output of the ground truth in the semantic visualization (is on by default).
     * Arrow-Keys: Allow to drive the car manually (just for emergency)
 
 ## Additional Script Arguments
