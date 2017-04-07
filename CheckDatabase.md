@@ -6,7 +6,7 @@ This chapter explains, how to check if the DeepDriving trainings database is ins
 
 ## Pre-Requirements
 
-* The caffe framework from the branch "deepdriving" is build and installed correctly.
+* The caffe framework from this repository is build and installed correctly.
 
 ## Download the Trainings Database
 
