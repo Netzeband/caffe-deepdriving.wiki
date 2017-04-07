@@ -96,7 +96,7 @@ cd <repository-path>/torcs
 ./torcs_verify_fast.sh <path-to-database>
 ```
 
-* The tool exists aeronautically when all frames were processed. Alternatively it can be closed by pressing CTRL+C.
+* The tool exists automatically when all frames were processed. Alternatively it can be closed by pressing CTRL+C.
 
 ## Error Measurement Examples
 
