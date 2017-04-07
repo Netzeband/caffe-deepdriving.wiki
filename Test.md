@@ -110,7 +110,7 @@ cd <repository-path>/torcs
     * _[AI]_: The drive controller receives the indicators (e.g. lane positions) from the neural network.
     * _[no AI]_: The drive controller receives the indicators from TORCS directly, no neural network is used for driving.
 
-* In the right bottom the error measurements for every indicator is shown. The red bars represent the current error, while the blue bars represent the mean error for the whole application run-time. The errors are calculated as squared difference between the estimated indicators and the ground truth. 
+* In the right bottom the error measurements for every indicator is shown. The red bars represent the current error, while the blue bars represent the mean error for the whole application run-time. The errors are calculated as absolute difference between the estimated indicators and the ground truth. 
 
 * The error bars just provide a qualitative feeling for the error measurement. After the application is stopped by hitting the "ESC" key, the quantitative error values are printed to the terminal. 
 
