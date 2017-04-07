@@ -136,4 +136,4 @@ The following script arguments are possible:
 
 ## Next Step
 
-* [[Error Measurement of Training Data|ErrorMeas]]
+* [[Train the Network|Training]]
