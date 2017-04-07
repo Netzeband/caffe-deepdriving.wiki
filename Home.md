@@ -1,4 +1,4 @@
-#DeepDriving for Caffe 1.0.0rc5
+# DeepDriving for Caffe 1.0.0rc5
 
 This is a version of the DeepDriving project (see: http://deepdriving.cs.princeton.edu/) which is based on the caffe release 1.0.0rc5 instead of an unknown release from the year 2014. It is basically the original DeepDriving implementation with some small enhancements.
 
