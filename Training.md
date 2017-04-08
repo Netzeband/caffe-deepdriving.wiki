@@ -51,7 +51,7 @@ cd <repository-path>/torcs
 
 * During training the stochastic gradient descent solver outputs the current batch-loss every 100 iterations. Furthermore the current solver-state is stored every 2000 iterations.
 
-* On a i7 4770k processor (32 GB Ram) with NVidia GTX 680 (4 GB RAM) and training samples stored on a SSD, a training rate of 2,2 Iterations per Second cab be achieved. Thus a full training with around 140000 iteration can be finished within around 18 hours.
+* On a i7 4770k processor (32 GB Ram) with NVidia GTX 680 (4 GB RAM) and training samples stored on a SSD, a training rate of 2,2 Iterations per Second cab be achieved. Thus a full training with around 140000 iterations can be finished within around 18 hours.
 
 * Due to the random access to the LevelDB training database one major bottleneck is the reading of the training samples from hard-disk. Thus storing the training samples on a SSD improves the training speed significantly. 
 
