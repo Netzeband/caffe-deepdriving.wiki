@@ -10,13 +10,13 @@ This chapter explains, how to check if the DeepDriving trainings database is ins
 
 ## Download the Trainings Database
 
-* You can download the original trainings database from the DeepDriving homepage: http://deepdriving.cs.princeton.edu/
+* You can download the original training database from the DeepDriving homepage: http://deepdriving.cs.princeton.edu/
     * It is called: TORCS_trainset (http://deepdriving.cs.princeton.edu/TORCS_trainset.zip)
     * ***Attention:*** The zip file is larger than 50GB!
 
-* Unzip the trainings-data to a directory you want.
+* Unzip the training-data to a directory you want.
 
-* (optional) Add the path to the trainings-data to the environment
+* (optional) Add the path to the training-data to the environment
 
 ```
 export DEEPDRIVING_DATABASE_PATH=<path-to-database>
@@ -42,7 +42,7 @@ cd <repository-path>/torcs
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/01-visualize-database.png)
 
-* At the start the application is in PAUSE mode. Focus the window and press `p` to disable the PAUSE mode.
+* At the start, the application is in PAUSE mode. Focus the window and press `p` to disable the PAUSE mode.
 
 * The following shortcuts are possible:
     * `p`: Enable or disable PAUSE mode.
