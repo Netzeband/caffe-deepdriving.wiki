@@ -158,4 +158,4 @@ source ~/.bashrc
 
 ## Next Step
 
-* (Optional) [[Check Database|CheckDatabase]]
+* [[Visualize the Trainings-Data|CheckDatabase]]
