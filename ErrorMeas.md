@@ -5,7 +5,7 @@ This chapter explains how to verify recorded data in terms of network performanc
 ## Pre-Requirements
 
 * The caffe framework from this repository is build and installed correctly.
-* Recorded data (for example the trainings data from the original DeepDriving project). See: [[here|CheckDatabase]]
+* Recorded data are available (for example the training data from the original DeepDriving project). See: [[here|CheckDatabase]]
 
 ## Environment Setup
 
@@ -25,12 +25,12 @@ export DEEPDRIVING_CAFFE_PATH=<path-to-installation>
 
 * ***(optional)*** `DEEPDRIVING_MEAN_PATH` must contain a path to the mean-file which is used to normalise the input images for the network (for example `<repository-path>/torcs/pre_trained/driving_mean_1F.binaryproto`). If this variable is not defined, the mean-file from this repository is used (which has been generated out of the DeepDriving training data). 
 
-* ***(optional)*** `DEEPDRIVING_GPU` must contain the ID of the GPU which should be used for inference. On a single GPU system, this ID is normally 0. If this variable is not defined or contains the value -1, the CPU is used instead of the GPU, which leads to a bad performance. Note, that Caffe must be compiled for GPU support with CUDA and cuDNN to allow the DeepDriving network to be calculated on GPU.
+* ***(optional)*** `DEEPDRIVING_GPU` must contain the ID of the GPU which should be used for inference. On a single GPU system, this ID is normally 0. If this variable is not defined or contains the value -1, the CPU is used instead of the GPU, which leads to bad performance. Note, that Caffe must be compiled for GPU support with CUDA and cuDNN to allow the DeepDriving network calculating on GPU.
 
 ## Start the (graphical) Database Verification Tool
 
 * Run the verification script from the caffe-repository:
-    * ***Note:*** The first parameter is only necessary if another database is used then the database defined by `DEEPDRIVING_DATABASE_PATH`.
+    * ***Note:*** The first parameter is only necessary if another database is used than the database defined by `DEEPDRIVING_DATABASE_PATH`.
 
 ```
 cd <repository-path>/torcs
@@ -75,14 +75,6 @@ Error Measurements:
  Fast   	 0.00339844 	 0.0450279 	 0.00203906
  Sum    	 0.138059 	 0.25712 	 0.0130042
 Number of Error Measurements: 5120
-
-
-*** Time Summary for the Neural Net ***
-Number of Inferences: 693
-Mean Process Time   : 0.0147964s
-Mean Forward Time   : 0.01445s
-Max Process Time   : 0.0399579s
-Max Forward Time   : 0.0391422s
 ```
 ## Start the (fast) Database Verification Tool
 
@@ -102,9 +94,9 @@ cd <repository-path>/torcs
 
 * There are three types of error measures calculated: The mean absolute error (MAE) and the standard deviation (SD) of the absolute error. These are the error types used by the author of the DeepDriving project to compare different models with each other.
 
-* Furthermore also the mean squared error is calculated. The sum of the mean squared error of all indicators is used as loss for optimising the network during training. 
+* Furthermore also the mean squared error is calculated. The sum of the mean squared error of all indicators is used as loss for optimizing the network during training. 
 
-* Here are some example error measurements available (Loss):
+* Here are some example error measurements (Loss):
 
  Checkpoint                     | Training-Set Loss | Test-Set Loss (TORCS_Caltech_1F_Testing_280)
 ------------------------------- | ----------------- | ---------------------------------------------
