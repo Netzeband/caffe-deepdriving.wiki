@@ -55,9 +55,9 @@ cd <repository-path>/torcs
 
 * Define the win condition (or just keep the default values) and press "Accept".
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/07-record-data.png)
-
 * Press "New Race".
+
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/07-record-data.png)
 
 * After the start of the race, press '1' to '6', '9' and 'M' (maybe several times) to disable all HUD elements. Press F2 to switch to the first person view. Sometimes you have to select the right car with 'Page-Up'.
 
