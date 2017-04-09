@@ -29,7 +29,7 @@ cd <repository-path>/torcs
 ./torcs_record.sh <path-to-database>
 ```
 
-* You should see a window which shows a semantic situation description (lanes, position of host car, distance to traffic cars) and the corresponding frame from the game. On the terminal you can see the label-values for every frame.
+* You should see a window which shows a semantic situation description (lanes, position of host car, distance to traffic cars) and the corresponding frame from the game.
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/01-record-data.png)
 
@@ -59,7 +59,7 @@ cd <repository-path>/torcs
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/07-record-data.png)
 
-* After the start of the race, press '1' to '6', '9' and 'M' (maybe several times) to disable all HUD elements. Press F2 to switch to the first person view. Sometimes you have to select the right car with 'Page-Up'.
+* After the start of the race, press '1' to '6', '9' and 'M' (maybe several times) to disable all HUD elements. Press F2 to switch to the first person view. Sometimes you have to select the player car with 'Page-Up'.
 
 * Afterwards, select the Semantic Visualization window (the window with the green background) and press "p" to enable data communication between TORCS and the Caffe application. 
 
