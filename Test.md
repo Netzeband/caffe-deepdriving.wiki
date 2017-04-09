@@ -26,7 +26,7 @@ export DEEPDRIVING_CAFFE_PATH=<path-to-installation>
 
 * ***(optional)*** `DEEPDRIVING_MEAN_PATH` must contain a path to the mean-file which is used to normalise the input images for the network (for example `<repository-path>/torcs/pre_trained/driving_mean_1F.binaryproto`). If this variable is not defined, the mean-file from this repository is used (which has been generated out of the DeepDriving training data). 
 
-* ***(optional)*** `DEEPDRIVING_GPU` must contain the ID of the GPU which should be used for inference. On a single GPU system, this ID is normally 0. If this variable is not defined or contains the value -1, the CPU is used instead of the GPU, which leads to a bad performance. Note, that Caffe must be compiled for GPU support with CUDA and cuDNN to allow the DeepDriving network to be calculated on GPU.
+* ***(optional)*** `DEEPDRIVING_GPU` must contain the ID of the GPU which should be used for inference. On a single GPU system, this ID is normally 0. If this variable is not defined or contains the value -1, the CPU is used instead of the GPU, which leads to bad performance. Note, that Caffe must be compiled for GPU support with CUDA and cuDNN to allow the DeepDriving network calculating on GPU.
 
 ## Starting the Application
 
@@ -38,7 +38,7 @@ export DEEPDRIVING_CAFFE_PATH=<path-to-installation>
 cd <repository-path>/torcs
 ``` 
 
-* ***Note:*** It is necessary to start the scripts from this directory, since otherwise the application cannot find data files like the pre-trained model and the images for the GUI.
+* ***Note:*** It is necessary to start the scripts from this directory, since otherwise the application cannot find some files, like the pre-trained model and the images for the GUI.
 
 * Start the application. As first parameter the number of lanes must be provided.
     * Example: The track "chenyi-E-Track 6" uses 3 lanes, thus the first parameter must be 3.
@@ -89,13 +89,13 @@ cd <repository-path>/torcs
 
 * Sometimes the car leaves the road, if it tries to change the lane inside a curve. Use a track without sharp curves to prevent those issues.
 
-* On some tracks the lane detection fails (also on the original project sources). For example at the track "chenyi-E-Track 3" it detects 3 lanes at the starting position when it drives at the right lane. This may lead to situation, where the host car tries to overtake a traffic car on the non existing lane right from the right lane. Switch to another track, to prevent those situations.
+* On some tracks the lane detection fails (also on the original project sources). For example at the track "chenyi-E-Track 3" it detects 3 lanes at the starting position when it drives at the right lane. This may lead to situations, where the host car tries to overtake a traffic car on the non existing lane right from the current lane. Switch to another track, to prevent those situations.
 
 ## GUI Explanation
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/run/10-run-torcs.png)
 
-* In the lane view always the current lane and the adjacent lanes are visible. Which means there will be at maximum 3 lanes visible, if the host-car is driving in the center lane or just two, if the host-car is driving at the left or right lane. If the host-car is driving on the most left or right lane marking, only one lane is visible.
+* The lane view shows always the current lane and the adjacent lanes. Thus there will be at maximum 3 lanes visible, if the host-car is driving in the center lane. There are only two lanes visible, if the host-car is driving at the left or right lane. If the host-car is driving on the lane markings of the most left or right lane, only one lane is visible in the semantic window.
 
 * The host-car position and rotation is represented by the red box with green outline. The green outline is the estimated position, while the red box is the actual position provided by the ground truth. 
 
@@ -110,9 +110,9 @@ cd <repository-path>/torcs
     * _[AI]_: The drive controller receives the indicators (e.g. lane positions) from the neural network.
     * _[no AI]_: The drive controller receives the indicators from TORCS directly, no neural network is used for driving.
 
-* In the right bottom the error measurements for every indicator is shown. The red bars represent the current error, while the blue bars represent the mean error for the whole application run-time. The errors are calculated as absolute difference between the estimated indicators and the ground truth. 
+* In the right bottom the error measure for every indicator is shown. The red bars represent the current error, while the blue bars represent the mean error for the whole application run-time. The errors are calculated as absolute difference between the estimated indicators and the ground truth. 
 
-* The error bars just provide a qualitative feeling for the error measurement. After the application is stopped by hitting the "ESC" key, the quantitative error values are printed to the terminal. 
+* The error bars just provide a qualitative feeling for the error measure. After the application is stopped by hitting "ESC", the quantitative error values are printed to the terminal. 
 
 ## Shortcuts
 
