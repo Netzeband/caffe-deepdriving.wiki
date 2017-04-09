@@ -40,9 +40,9 @@ cd caffe-deepdriving
 cmake-gui &
 ``` 
 
-* Add the path to the cloned repository in the field "Where is the source code". This path is referred in this instructions as `<repository-path>`.
+* Add the path to the cloned repository in the field "Where is the source code". This path is referred in this instruction as `<repository-path>`.
 * Enter `<repository-path>/build/linux-64-gpu/release` in the field "Where to build the binaries".
-    * ***Note:*** In this instructions we will build caffe for a 64bit Linux (Ubuntu 14.04) with GPU support.
+    * ***Note:*** In this instruction we will build caffe for a 64bit Linux (Ubuntu 14.04) with GPU support.
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/caffe-deepdriving/Images/install/01-cmake-setup.png)
 
@@ -57,9 +57,9 @@ cmake-gui &
 * ***Note:*** All new build-variables are highlighted red in the variable-window. This is normal and does not indicate an error.
 
 * Possible issues:
-    * ***Any pyhton module is not found:*** This can be ignored, since the DeepDriving project does not use python at all.
-    * ***cuDNN not found:*** For GPU build you need cuDNN. Download it from https://developer.nvidia.com/rdp/cudnn-download (registration necessary) and copy the content of the archive (header-file and precompiled library) into the cuda installation directory (for example `/usr/local/cuda/`).
-    * ***For the HDF5 include dir there is the value: HDF5-NOTFOUND***: This was seen on Ubuntu 14.04. However during configuration there was the message "Found HDF5: /usr/lib/x86_64-linux-gnu/libhdf5_hl.so;/usr/lib/x86_64-linux-gnu/libhdf5.so". It turned out, that Caffe was able to compile without issues. Thus the HDF5-NOTFOUND entry can be ignored in this case.
+    * ***Any pyhton module is missing:*** This can be ignored, since the DeepDriving project does not use python at all.
+    * ***cuDNN not found:*** It is recommended to use the GPU and cuDNN. Download it from https://developer.nvidia.com/rdp/cudnn-download (registration necessary) and copy the content of the archive (header-file and precompiled library) into the cuda installation directory (for example `/usr/local/cuda/`).
+    * ***The HDF5 include directory is set to HDF5-NOTFOUND***: This was seen on Ubuntu 14.04. However during configuration there was the message "Found HDF5: /usr/lib/x86_64-linux-gnu/libhdf5_hl.so;/usr/lib/x86_64-linux-gnu/libhdf5.so". It turned out, that Caffe was able to compile without issues. Thus the HDF5-NOTFOUND entry can be ignored in this case.
     
 * If everything is correct it should look like:
 
@@ -127,7 +127,7 @@ Configuring done
 
 * Click on "Generate" to generate the makefile. In the console window you should see "Generating done".
 
-* Change directory in the terminal to the build directory
+* Change the directory in the terminal to the build directory
 
 ```
 cd <repository-path>/build/linux-64-gpu/release
