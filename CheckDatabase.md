@@ -1,4 +1,4 @@
-# Check DeepDriving Database (optional)
+# Visualize DeepDriving Database (optional)
 
 ## Introduction
 
