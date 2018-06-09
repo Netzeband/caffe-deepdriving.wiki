@@ -14,8 +14,8 @@
      sudo apt-get install libvorbis-dev
      sudo apt-get install libxxf86vm-dev
      sudo apt-get install libxmu-dev
-     sudo apt-get install libXrender-dev
-     sudo apt-get install libXrandr-dev
+     sudo apt-get install libxrender-dev
+     sudo apt-get install libxrandr-dev
      sudo apt-get install libz-dev
      sudo apt-get install libpng-dev
 ```
